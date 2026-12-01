@@ -2,11 +2,11 @@ loading model ...
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
   warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
 Fetching 27 files:   0%|          | 0/27 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Fetching 27 files:   4%|▎         | 1/27 [00:00<00:02,  9.30it/s]Fetching 27 files:  19%|█▊        | 5/27 [00:00<00:02,  8.63it/s]Fetching 27 files:  37%|███▋      | 10/27 [00:00<00:01, 12.88it/s]Fetching 27 files:  44%|████▍     | 12/27 [00:00<00:01, 13.94it/s]Fetching 27 files:  52%|█████▏    | 14/27 [00:04<00:07,  1.84it/s]Fetching 27 files:  59%|█████▉    | 16/27 [00:05<00:05,  2.01it/s]Fetching 27 files:  67%|██████▋   | 18/27 [00:05<00:03,  2.68it/s]Fetching 27 files:  74%|███████▍  | 20/27 [00:05<00:02,  3.45it/s]Fetching 27 files:  81%|████████▏ | 22/27 [00:05<00:01,  4.38it/s]Fetching 27 files:  89%|████████▉ | 24/27 [00:06<00:00,  5.11it/s]Fetching 27 files:  96%|█████████▋| 26/27 [00:06<00:00,  5.79it/s]Fetching 27 files: 100%|██████████| 27/27 [01:50<00:00, 18.34s/it]Fetching 27 files: 100%|██████████| 27/27 [01:50<00:00,  4.10s/it]
-Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights: 100%|██████████| 313/313 [00:00<00:00, 12294.83it/s]
-Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:00,  9.01it/s]Fetching 7 files:  86%|████████▌ | 6/7 [00:00<00:00,  7.82it/s]Fetching 7 files: 100%|██████████| 7/7 [00:07<00:00,  1.50s/it]Fetching 7 files: 100%|██████████| 7/7 [00:07<00:00,  1.10s/it]
-Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 10721.92it/s]
-Fetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s]Fetching 20 files: 100%|██████████| 20/20 [00:00<00:00, 2736.64it/s]
-model loaded in 122.3s
-sample1_egyptian.wav: 6.46s audio, 43.6s synth, RTF 6.75x
-sample2_codeswitch.wav: 2.91s audio, 31.8s synth, RTF 10.93x
+Fetching 27 files:  19%|█▊        | 5/27 [00:00<00:01, 14.23it/s]Fetching 27 files:  48%|████▊     | 13/27 [00:01<00:01,  8.67it/s]Fetching 27 files:  56%|█████▌    | 15/27 [00:01<00:01,  7.90it/s]Fetching 27 files:  63%|██████▎   | 17/27 [00:01<00:01,  8.78it/s]Fetching 27 files:  78%|███████▊  | 21/27 [00:02<00:00,  6.03it/s]Fetching 27 files:  89%|████████▉ | 24/27 [00:03<00:00,  7.26it/s]Fetching 27 files:  96%|█████████▋| 26/27 [00:03<00:00,  7.43it/s]Fetching 27 files: 100%|██████████| 27/27 [00:09<00:00,  1.13it/s]Fetching 27 files: 100%|██████████| 27/27 [00:09<00:00,  2.98it/s]
+Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights: 100%|██████████| 313/313 [00:00<00:00, 4818.31it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  86%|████████▌ | 6/7 [00:00<00:00, 22.41it/s]Fetching 7 files: 100%|██████████| 7/7 [00:03<00:00,  2.28it/s]
+Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights:  80%|████████  | 424/527 [00:00<00:00, 4235.41it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 4706.51it/s]
+Fetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s]Fetching 20 files: 100%|██████████| 20/20 [00:00<00:00, 1835.90it/s]
+model loaded in 17.3s
+sample1_egyptian.wav: 6.33s audio, 86.6s synth, RTF 13.68x
+sample2_codeswitch.wav: 2.92s audio, 64.1s synth, RTF 21.95x
